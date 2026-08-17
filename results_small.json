@@ -1,0 +1,47 @@
+{
+  "mode": "steady",
+  "config": {
+    "mode": "steady",
+    "concurrency": 5,
+    "requests": 20,
+    "temperature": 0.7,
+    "out": "results_small.json",
+    "func": "<function cmd_steady at 0x1011ac040>"
+  },
+  "summary": {
+    "label": "steady concurrency=5",
+    "total_requests": 20,
+    "successes": 20,
+    "failures": 0,
+    "error_rate_pct": 0.0,
+    "error_breakdown": {},
+    "retried_success_count": 0,
+    "max_attempt_count": 1,
+    "latency_by_kind": {
+      "long": {
+        "count": 5,
+        "p50_latency_s": 5.121,
+        "p95_latency_s": 8.942,
+        "mean_latency_s": 6.105,
+        "max_latency_s": 9.564
+      },
+      "short": {
+        "count": 15,
+        "p50_latency_s": 0.616,
+        "p95_latency_s": 1.306,
+        "mean_latency_s": 0.792,
+        "max_latency_s": 1.308
+      }
+    },
+    "wall_clock_s": 11.98,
+    "p50_latency_s": 0.83,
+    "p95_latency_s": 6.608,
+    "p99_latency_s": 8.973,
+    "mean_latency_s": 2.12,
+    "max_latency_s": 9.564,
+    "total_input_tokens": 1304,
+    "total_output_tokens": 2295,
+    "output_tokens_per_sec": 191.6,
+    "requests_per_sec": 1.67
+  }
+}
